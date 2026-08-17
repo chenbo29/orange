@@ -1,3 +1,5 @@
+
+
 # SWBT
 
  ![SWBT](logo.jpg)
@@ -23,7 +25,7 @@ A PHP Framework of [swoole](https://www.swoole.com/) with [beanstalkd](http://kr
  ![SWBT](flowchart.png)
 
 ### Install [Swoole](http://www.swoole.com)
-* sudo apt-get install -y php-pear php7.0-dev
+* sudo apt-get install -y php-pear php7.1-dev
 * sudo pecl install swoole
 * Swoole仅支持 Linux、FreeBSD、MacOS 三种操作系统（在Windows平台，可使用CygWin或WSL(Windows Subsystem for Linux)），因此**基于Swoole的SWBT同样无法在Windows系统下运行**。
 * [Doc](https://wiki.swoole.com/wiki/page/6.html)
